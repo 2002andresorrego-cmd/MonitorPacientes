@@ -5,22 +5,6 @@ Stack: **React** (frontend) + **Node.js/Express** (backend, API REST) + **MongoD
 
 ---
 
-
-| HU | Funcionalidad | Encargado |
-|----|---------------|-----------|
-| HU001 | Login seguro con roles | Andrés |
-| HU002 | Registro de paciente | Sebastián |
-| HU003 | Registro de signos vitales | Bruno |
-| HU004 | Profesional visualiza signos de sus pacientes | Vicente |
-| HU005 | Alerta automática cuando un valor sale de rango | Andrés |
-| HU008 | Admin crea/gestiona usuarios | Vicente |
-| HU010 | Admin asigna pacientes a profesionales | Sebastián |
-| HU012 | Paciente ve su propio historial | Vicente |
-
-
-
----
-
 ## Cómo correrlo 
 
 Necesitas tener instalado **Node.js** y una cuenta de **MongoDB Atlas**.
